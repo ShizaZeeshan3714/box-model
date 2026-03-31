@@ -1,0 +1,21 @@
+body {font-family: cursive;
+background-color: rgb(205, 236, 255);
+}
+#div1{
+width: 325px;
+background-color: rgb(161, 126, 231);
+border:2px solid rgb(243, 211, 217);
+margin:15 px;
+height: 220 px;
+padding: 25 px;
+float: left;
+}
+#div2{
+    width: 325px;
+    background-color: rgb(172, 205, 226);
+    border: 2px solid rgb(206, 164, 255);
+    margin: 15 px;
+     height: 220 px ;
+     padding: 25 px;
+    float: left;
+}
